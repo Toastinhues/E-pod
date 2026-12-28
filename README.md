@@ -1,5 +1,5 @@
 # PageTune 
-
+<img width="3771" height="925" alt="Pagetune banner" src="https://github.com/user-attachments/assets/eeb021c1-5b67-459d-82ff-24162f2162bd" />
 ### What it is?
 
 PageTune is one of the most advance e readers on the markeet with custom PCB's access to internet nad a battery life thats gonna last you a full journey along with a e ink display which helps in reading and battery life ! PageTune is a ipod as well with its bluetooth capabilities and aux output allowingg you to stream music almost effotlessly and most importantly it uses a fast yet intuitive softawre. and no SD card because hey its 2027 who even used sd cards
